@@ -7,7 +7,7 @@
 body {
   justify-content: center;
   align-items: center;
-  min-height: 100vh;
+  height: 100vh;
   background-color: black;
 }
 
@@ -15,6 +15,7 @@ body {
 /*Main Section*/
 
 main {
+  max-width: 80%;
   justify-content: center;
   align-items: center;
   justify-content:space-evenly;
