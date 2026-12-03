@@ -27,6 +27,7 @@ main {
 .allcontainer{
   display: grid;
   grid-template-columns: 1fr ;
+  max-width: 80%;
 }
 
 .container1 {
